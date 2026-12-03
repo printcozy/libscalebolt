@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
 void is_palindrome() {
     std::string text = "level";
     bool palindrome = true;
@@ -14,12 +8,6 @@ void is_palindrome() {
         if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
     }
     (void)palindrome;
-}
-
-void power_of_two() {
-    unsigned int n = 64u;
-    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
-    (void)is_power;
 }
 
 void count_zeros() {
@@ -30,15 +18,15 @@ void count_zeros() {
 }
 
 extern "C" int prime_bridge();
-extern "C" void cobalt_signal();
-extern "C" void placid_maple();
+extern "C" void hidden_maple();
+extern "C" void quiet_compass();
+extern "C" void calm_haven();
 
 int main() {
-    cube_value();
     is_palindrome();
-    power_of_two();
     count_zeros();
-    cobalt_signal();
-    placid_maple();
+    hidden_maple();
+    quiet_compass();
+    calm_haven();
     return prime_bridge();
 }
